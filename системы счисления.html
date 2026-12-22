@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Системы счисления</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f4f8;
+            color: #222;
+        }
+        header {
+            background-color: #1a365d;
+            color: #fff;
+            padding: 25px 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #2b6cb0;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            color: #fbd38d;
+        }
+        main {
+            max-width: 850px;
+            margin: 25px auto;
+            padding: 25px;
+            background: #fff;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .term {
+            background-color: #ebf8ff;
+            border-left: 4px solid #2b6cb0;
+            padding: 12px 15px;
+            margin: 15px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #cbd5e0;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #2b6cb0;
+            color: #fff;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1a365d;
+            color: #fff;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+<header>
+        <h1>Основы информатики</h1>
+        <p>Базовый курс: теория, определения и правила</p>
+    </header>
+<nav>
+        <a href="обучалка.html">1. Информаткиа и измерение</a>
+        <a href="устройства%20компьютера.html">2. Устройство компьютера</a>
+        <a href="системы%20счисления.html">3. Системы счисления</a>
+        <a href="основы%20логики.html">4. Основы логики</a>
+        <a href="алгоритмы.html">5. Алгоритмы</a>
+    </nav>
+<main>
+    <h2>Раздел 3. Системы счисления</h2>
+    <div class="term">
+        <strong>Система счисления</strong>- — это способ записи чисел с помощью определённого набора символов (алфавита) и правил. В информатике в основном используют позиционные системы, где значение цифры зависит от её места (разряда) в числе.
+    </div>
+ <h3>Главные понятия</h3>
+        <ul>
+            <li><strong>Алфавит</strong> -  набор допустимых цифр и символов.</li>
+            <li><strong>Основание</strong> -  количество символов в алфавите. Показывает, во сколько раз меняется вес соседних разрядов.</li>
+        </ul>
+
+    <table>
+        <tr>
+                <th>Система</th>
+                <th>Основание</th>
+                <th>Алфавит</th>
+                <th>Где используют</th>
+            </tr>
+            <tr>
+                <td>Двоичная</td>
+                <td>2</td>
+                <td>0;1</td>
+                <td>Основа работы компютера</td>
+            </tr>
+            <tr>
+                <td>Восьмиричная</td>
+                <td>8</td>
+                <td>0-7</td>
+                <td>Компактная записаь двоичных данных</td>
+            </tr>
+            <tr>
+                <td>Десятичная</td>
+                <td>10</td>
+                <td>0-10</td>
+                <td>Привычный счёт в повседневной жизни</td>
+            </tr>
+            <tr>
+                <td>Шестандцатеричная</td>
+                <td>16</td>
+                <td>0-9,A-F(A=10,F=15)</td>
+                <td>Цвета в веб-дизайне, адреса памяти, дампы</td>
+            </tr>
+    </table>
+
+    <h3>Как переводить числа</h3>
+    <ul>
+            <li><strong>1. Из любой системы в десятичную</strong> —  умножить каждую цифру на основание в степени номера разряда (справа налево, начиная с 0) и сложить. Пример: 1101? = 1?2? + 1?2? + 0?2? + 1?2? = 8 + 4 + 0 + 1 = 13??.</li>
+            <li><strong>2. Из десятичной в другую</strong> — делить число на основание новой системы с остатком, пока частное не станет 0, затем выписать остатки снизу вверх (от последнего к первому). Пример: 13?? в двоичную — делим на 2: остатки 1, 0, 1, 1 > 1101?.</li>
+            <li><strong>3. Между двоичной, восьмеричной и шестнадцатеричной</strong> — удобно группировать биты без деления в столбик:<p>• Триады (по 3 бита) — для перевода между двоичной и восьмеричной (8 = 2?).</p><p>• Тетрады (по 4 бита) — для перевода между двоичной и шестнадцатеричной (16 = 2?).</p></li>
+        </ul>
+
+
+</main>
+
+</body>
+</html>

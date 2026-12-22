@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Основы логики</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f4f8;
+            color: #222;
+        }
+        header {
+            background-color: #1a365d;
+            color: #fff;
+            padding: 25px 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #2b6cb0;
+            padding: 12px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+            color: #fbd38d;
+        }
+        main {
+            max-width: 850px;
+            margin: 25px auto;
+            padding: 25px;
+            background: #fff;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .term {
+            background-color: #ebf8ff;
+            border-left: 4px solid #2b6cb0;
+            padding: 12px 15px;
+            margin: 15px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #cbd5e0;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #2b6cb0;
+            color: #fff;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #1a365d;
+            color: #fff;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+<header>
+        <h1>Основы информатики</h1>
+        <p>Базовый курс: теория, определения и правила</p>
+    </header>
+<nav>
+        <a href="обучалка.html">1. Информаткиа и измерение</a>
+        <a href="устройства%20компьютера.html">2. Устройство компьютера</a>
+        <a href="системы%20счисления.html">3. Системы счисления</a>
+        <a href="основы%20логики.html">4. Основы логики</a>
+        <a href="алгоритмы.html">5. Алгоритмы</a>
+    </nav>
+<main>
+    <h2>Раздел 4. Основы логики</h2>
+    <div class="term">
+        <strong>Основы логики  в информатике (булева алгебра)</strong> — это правила работы с высказываниями, которые могут быть либо истинны (1), либо ложны (0), а также операции над ними для описания условий в программах и работы схем компьютера.
+    </div>
+    <h3>Главные понятия</h3>
+    <ul>
+        <li><strong>Высказывание</strong> — утверждение, про которое можно однозначно сказать, истинно оно или ложно (например: «5 больше 3» — истина 1, «Земля плоская» — ложь 0). Не являются высказываниями вопросы и восклицания.</li>
+        <li><strong>Логическая переменная</strong> —  обозначает высказывание (A, B, x) и принимает значение 0 или 1.</li>
+        <li><strong> Логическое выражение</strong> — формула из переменных и операций, итогом которой тоже становится 0 или 1.</li>
+    </ul>
+    <h3>Базовые логические операции</h3>
+    <ul>
+        <li><strong>Инверсия (НЕ, ¬A, not A)</strong> — меняет значение на противоположное: из 0 делает 1, из 1 — 0.</li>
+        <li><strong>Конъюнкция (И, A ? B, and)</strong> —  истинна (1), только когда оба высказывания истинны.</li>
+        <li><strong>Дизъюнкция (ИЛИ, A ? B, or)</strong> —  истинна (1), если истинно хотя бы одно высказывание; ложна (0), только когда оба ложны.</li>
+        <li><strong>Импликация (A > B, «если A, то B»)</strong> — ложна (0), только когда из истины (1) следует ложь (0); во всех остальных случаях истинна (1).</li>
+        <li><strong>Эквивалентность (A - B, A ? B)</strong> — истинна (1), когда оба высказывания имеют одинаковое значение (оба 1 или оба 0).</li>
+    </ul>
+
+
+</main>
+
+</body>
+</html>
